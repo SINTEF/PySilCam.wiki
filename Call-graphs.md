@@ -1,4 +1,8 @@
-It is useful to generate call graphs of the call graphs based on static analysis of the codebase. This can be achieved with the Pyan package.
+It is useful to generate call graphs of the call graphs based on static analysis of the codebase.
+
+![](https://raw.githubusercontent.com/wiki/SINTEF/PySilCam/images/call_graph_example.png)
+
+This can be achieved with the Pyan package.
 
 Install Pyan with:
 
