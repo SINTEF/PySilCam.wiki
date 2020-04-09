@@ -1,4 +1,4 @@
-It is useful to generate call graphs of the call graphs based on static analysis of the codebase.
+It is useful to generate call graphs of the call graphs based on static analysis of the codebase. Below is an example of the function calls when using `silcam process` (master on 09/04/20):
 
 ![](https://raw.githubusercontent.com/wiki/SINTEF/PySilCam/images/call_graph_example.png)
 
