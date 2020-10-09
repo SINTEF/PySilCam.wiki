@@ -32,7 +32,8 @@ Options:
 
 `--version` Show version.
 
-Plotting and analysis:
+# Plotting and analysis:
+
 There is a notebook, here, which shows some examples of what you can do with the data that comes from 'silcam process':
 https://github.com/SINTEF/PySilCam/blob/master/notebooks/SizeDistributions.ipynb
 
