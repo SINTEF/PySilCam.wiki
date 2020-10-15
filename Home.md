@@ -55,3 +55,17 @@ The following main processing steps are applied to each image recorded by the si
 The background image used for correction of each raw image is calculated from an average of images recorded immediately prior to the raw image being processed. This allows for real-time moving average background correction. The correction of images reduces noise and gradients in background illumination and small fouling artefacts that may appear of the optics.
 
 The background correction is performed such that corrected pixel values retain sensible physical units, and thus pixel intensities within areas of a corrected image can be (approximately) related to attenuation. The shape of the approximated transmitted spectra (albeit limited to the RGB channels of the camera) can be used as a more quantifiable metric for certain types of material, which can be related to other measurable optical properties and remote sensing.
+
+# Classification of particles
+
+Here is an outline of the workflow used to classify particle types using a the convolutional neural network in PySilCam:
+
+![](images/SilCam-Classification_workflow.bmp)
+
+An example of how this type of classification can differentiate eggs, larvae and copepods:
+
+![](images/SilCam-Classification_larvae_copepods_eggs.bmp)
+
+Unsupervised T-SNE clustering of SilCam images of eggs, larvae and copepods indicates that there is potential for unsupervised classification of this type of particle data:
+
+![](images/SilCam-TSNE_copepods_larvae_eggs.png)
