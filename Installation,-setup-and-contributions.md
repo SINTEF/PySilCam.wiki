@@ -6,7 +6,7 @@ Please see the [README](https://github.com/emlynjdavies/PySilCam/blob/public/REA
 
 ## Setup pysilcam
 
-Unzip the trained machine learning model from [here](/SINTEF/PySilCam.wiki/ml_models/keras_model.h5)
+Unzip the trained machine learning model from [here](/SINTEF/PySilCam/ml_models/keras_model.h5)
 
 The config.ini file (example in the pysilcam folder) assumes you put these files here: 'C:/model/'
 
