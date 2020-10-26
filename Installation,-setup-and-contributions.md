@@ -18,7 +18,7 @@ Change the model_path config line if you unzip the model to a different location
 * Follow instructions here for generating ssh key and adding it to github: [https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 * Clone from github at: emlynjdavies/pysilcam:
 
-`git clone https://github.com/emlynjdavies/PySilCam`
+`git clone https://github.com/SINTEF/PySilCam`
 * Move to the repo:
 
 `cd PySilCam`
