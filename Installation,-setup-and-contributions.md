@@ -2,7 +2,7 @@
 
 ## Install and setup python
 
-Please see the [README](https://github.com/emlynjdavies/PySilCam/blob/public/README.md) file for the latest details on how to install and setup.
+Please see the [README](https://github.com/SINTEF/PySilCam/blob/master/README.md) file for the latest details on how to install and setup.
 
 ## Setup pysilcam
 
@@ -16,7 +16,7 @@ Change the model_path config line if you unzip the model to a different location
 
 * Use your github user account or create one
 * Follow instructions here for generating ssh key and adding it to github: [https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
-* Clone from github at: emlynjdavies/pysilcam:
+* Clone from github at: SINTEF/PySilCam:
 
 `git clone https://github.com/SINTEF/PySilCam`
 * Move to the repo:
