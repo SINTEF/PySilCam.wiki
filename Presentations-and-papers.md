@@ -16,6 +16,8 @@ Cortis Cooper, Eric Adams, Jonas Gros, (2021), An evaluation of models that esti
 
 Johan, P., Davies, E., Leirvik, F., Johansen, Ø. & Belore, R. (2021), Large-scale basin testing to simulate realistic oil droplet distributions from subsea release of oil and the effect of subsea dispersant injection. 163, 0–9
 
+Saad, A., Stahl, A., Våge, A., Davies, E., Nordam, T., Aberle, N., . . . Rajan, K. (2020). Advancing Ocean Observation with an AI-Driven Mobile Robotic Explorer. Oceanography, 33(3), 50-59. doi:10.2307/26962481
+
 E Davies, D McKee, SL Basedow, (2020), Is our understanding of particles near the ocean surface distorted by the narrow lens of ocean optics measurements?, Ocean Sciences Meeting, San Diego, 2020
 
 A Saad, E Davies, A Stahl, (2020), Recent Advances in Visual Sensing and Machine Learning Techniques for in-situ Plankton-taxa Classification, Ocean Sciences Meeting, San Diego, 2020
