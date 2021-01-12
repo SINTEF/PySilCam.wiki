@@ -14,7 +14,7 @@
 
 Cortis Cooper, Eric Adams, Jonas Gros, (2021), An evaluation of models that estimate droplet size from subsurface oil releases, Marine Pollution Bulletin, Volume 163, 111932, ISSN 0025-326X, https://doi.org/10.1016/j.marpolbul.2020.111932.
 
-Johan, P., Davies, E., Leirvik, F., Johansen, Ø. & Belore, R. (2021), Large-scale basin testing to simulate realistic oil droplet distributions from subsea release of oil and the effect of subsea dispersant injection. 163, 0–9
+Johan, P., Davies, E., Leirvik, F., Johansen, Ø. & Belore, R. (2021), Large-scale basin testing to simulate realistic oil droplet distributions from subsea release of oil and the effect of subsea dispersant injection. Marine Pollution Bulletin, Volume 163, 111934, ISSN 0025-326X, https://doi.org/10.1016/j.marpolbul.2020.111934.
 
 Saad, A., Stahl, A., Våge, A., Davies, E., Nordam, T., Aberle, N., . . . Rajan, K. (2020). Advancing Ocean Observation with an AI-Driven Mobile Robotic Explorer. Oceanography, 33(3), 50-59. doi:10.2307/26962481
 
