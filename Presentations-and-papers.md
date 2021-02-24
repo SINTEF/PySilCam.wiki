@@ -1,5 +1,6 @@
 # Here is a selection of some recent presentations and papers:
 
+## Media
 "Smart AUV kartlegger planteplankton"
 [https://gemini.no/2019/03/smart-auv-kartlegger-planteplankton/](https://gemini.no/2019/03/smart-auv-kartlegger-planteplankton/)
 
@@ -10,7 +11,7 @@
 
 "Advancing technology for measuring particles": [https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx](https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx)
 
---
+## Scientific Papers
 
 Davies, E. J., McKee, D. & Basedow, S. L. The hidden influence of large particles on ocean colour. Sci. Rep. 11, (2021).
 
