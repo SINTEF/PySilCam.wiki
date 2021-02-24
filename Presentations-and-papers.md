@@ -12,7 +12,7 @@
 
 --
 
-Davies, E. J., McKee, D. & Basedow, S. L. Hidden in plain sight: the influence of overlooked large particles on ocean colour. Sci. Rep. 11, (2021).
+Davies, E. J., McKee, D. & Basedow, S. L. The hidden influence of large particles on ocean colour. Sci. Rep. 11, (2021).
 
 Cortis Cooper, Eric Adams, Jonas Gros, (2021), An evaluation of models that estimate droplet size from subsurface oil releases, Marine Pollution Bulletin, Volume 163, 111932, ISSN 0025-326X, https://doi.org/10.1016/j.marpolbul.2020.111932.
 
