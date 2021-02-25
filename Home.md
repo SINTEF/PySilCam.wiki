@@ -69,3 +69,5 @@ An example of how this type of classification can differentiate eggs, larvae and
 Unsupervised T-SNE clustering of SilCam images of eggs, larvae and copepods indicates that there is potential for unsupervised classification of this type of particle data:
 
 ![](images/SilCam-TSNE_copepods_larvae_eggs.png)
+
+An interactive map of Frænfjorden, with SilCam, LISST and Turbidity profiles can be found [here](https://sintef.github.io/silcam/data/indorsemap2.html).
