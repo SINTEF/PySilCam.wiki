@@ -19,7 +19,7 @@ The SilCam is under continuing development to address the ever-evolving research
 **Past developments have enabled (and continue to support) research on the following topics:**
 * Quantifying the effect of subsea dispersant injection on oil droplet and gas bubble size distributions.
 * Quantifying the effect of high pressure on the efficiency of subsea dispersant injection applied to mixed oil and gas releases.
-* Mapping characteristics of particles surrounding a submarine mine tailings discharge.
+* Mapping characteristics of particles surrounding a submarine mine tailings discharge. An interactive map of Frænfjorden, with SilCam, LISST and Turbidity profiles can be found [here](https://sintef.github.io/silcam/data/indorsemap2.html).
 * Measurements of gas bubble size distributions from subsea gas releases.
 * Automatic identification of salmon lice.
 
