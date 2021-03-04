@@ -1,1 +1,1 @@
-`https://www.sintef.no/silcam/`
+[www.sintef.no/silcam](https://www.sintef.no/silcam/) [pysilcam.readthedocs.io](https://pysilcam.readthedocs.io/)
