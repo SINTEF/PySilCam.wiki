@@ -22,14 +22,18 @@ The SilCam is under continuing development to address the ever-evolving research
 * Mapping characteristics of particles surrounding a submarine mine tailings discharge. An interactive map of Frænfjorden, with SilCam, LISST and Turbidity profiles can be found [here](https://sintef.github.io/silcam/data/indorsemap2.html).
 * Measurements of gas bubble size distributions from subsea gas releases.
 * Automatic identification of salmon lice.
+* Automated subsea dispersant injection.
+* In-situ observations to support biogeochemical ocean models.
+* Enhancing capabilities for subsea blowout monitoring.
 
 **Ongoing activity relating directly to development of the SilCam include the following applications:**
 * Autonomous measurements of meso-zooplankton onboard AUVs.
-* Enhancing capabilities for subsea blowout monitoring.
-* In-situ observations to support biogeochemical ocean models.
+* Autonomous resource mapping of fish eggs, larvae, and copepods via combined imaging and acoustic monitoring.
 * New technology for real-time monitoring and modelling of drilling discharges.
-* Automated subsea dispersant injection.
 * Improving understanding of the nature and movement of marine oil snow.
+* Sediment monitoring relating to deep sea mining
+* In-situ settling velocity measurements
+* Near-surface particle monitoring
 
 **Future challenges we seek to address, include:**
 * Autonomous resource mapping of fish eggs, larvae, and copepods via combined imaging and acoustic monitoring.
@@ -37,6 +41,8 @@ The SilCam is under continuing development to address the ever-evolving research
 * Microplastic detection and monitoring.
 * Behaviour of meso-zooplankton within thin layers.
 * In-situ identification of sub-lethal toxic effects on meso-zooplankton.
+* Lagrangian monitoring
+* Environmental impact monitoring surrounding marine renewable energy devices
 
 # The Method
 
