@@ -15,6 +15,8 @@
 
 Davies, E. J., McKee, D. & Basedow, S. L. The hidden influence of large particles on ocean colour. Sci. Rep. 11, (2021).
 
+S. Bergum, A. Saad and A. Stahl, "Automatic in-situ instance and semantic segmentation of planktonic organisms using Mask R-CNN," Global Oceans 2020: Singapore – U.S. Gulf Coast, Biloxi, MS, USA, 2020, pp. 1-8, doi: 10.1109/IEEECONF38699.2020.9389377.
+
 Cortis Cooper, Eric Adams, Jonas Gros, (2021), An evaluation of models that estimate droplet size from subsurface oil releases, Marine Pollution Bulletin, Volume 163, 111932, ISSN 0025-326X, https://doi.org/10.1016/j.marpolbul.2020.111932.
 
 Johan, P., Davies, E., Leirvik, F., Johansen, Ø. & Belore, R. (2021), Large-scale basin testing to simulate realistic oil droplet distributions from subsea release of oil and the effect of subsea dispersant injection. Marine Pollution Bulletin, Volume 163, 111934, ISSN 0025-326X, https://doi.org/10.1016/j.marpolbul.2020.111934.
