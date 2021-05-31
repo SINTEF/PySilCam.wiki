@@ -1,6 +1,9 @@
 # Here is a selection of some recent presentations and papers:
 
 ## Media
+"A robotic microplankton sniffer dog"
+[norwegianscitechnews.com/2021/05/a-robotic-microplankton-sniffer-dog](https://norwegianscitechnews.com/2021/05/a-robotic-microplankton-sniffer-dog/)
+
 "Smart AUV kartlegger planteplankton"
 [https://gemini.no/2019/03/smart-auv-kartlegger-planteplankton/](https://gemini.no/2019/03/smart-auv-kartlegger-planteplankton/)
 
