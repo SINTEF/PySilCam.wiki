@@ -1,6 +1,9 @@
 # Here is a selection of some recent presentations and papers:
 
 ## Media
+"Observing our ocean’s ecosystem: A microscopic perspective on the importance of measuring particles in the ocean"
+[https://blog.sintef.com/sintefocean/protected-observing-our-oceans-ecosystem/](https://blog.sintef.com/sintefocean/protected-observing-our-oceans-ecosystem/)
+
 "A robotic microplankton sniffer dog"
 [norwegianscitechnews.com/2021/05/a-robotic-microplankton-sniffer-dog](https://norwegianscitechnews.com/2021/05/a-robotic-microplankton-sniffer-dog/)
 
