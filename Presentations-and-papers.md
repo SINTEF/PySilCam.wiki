@@ -19,6 +19,8 @@
 
 ## Scientific Papers
 
+N. M. Dannreuther,  D. Halpern,  J. Rullkötter,  D. Yoerger, "Technological Developments Since the Deepwater Horizon Oil Spill", Oceanography, 34(1), https://doi.org/10.5670/oceanog.2021.126
+
 Davies, E. J., McKee, D. & Basedow, S. L. The hidden influence of large particles on ocean colour. Sci. Rep. 11, (2021).
 
 S. Bergum, A. Saad and A. Stahl, "Automatic in-situ instance and semantic segmentation of planktonic organisms using Mask R-CNN," Global Oceans 2020: Singapore – U.S. Gulf Coast, Biloxi, MS, USA, 2020, pp. 1-8, doi: 10.1109/IEEECONF38699.2020.9389377.
