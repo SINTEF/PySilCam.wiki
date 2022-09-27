@@ -18,6 +18,7 @@
 "Advancing technology for measuring particles": [https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx](https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx)
 
 ## Scientific Papers
+Fragoso, G. M., Davies, E. J., Fossum, T. O., Ullgren, J. E., Majaneva, S., Aberle, N., Ludvigsen, M., & Johnsen, G. (2022). Contrasting phytoplankton-zooplankton distributions observed through autonomous platforms, in-situ optical sensors and discrete sampling. PloS One, 17(9), e0273874. https://doi.org/10.1371/journal.pone.0273874
 
 N. M. Dannreuther,  D. Halpern,  J. Rullkötter,  D. Yoerger, "Technological Developments Since the Deepwater Horizon Oil Spill", Oceanography, 34(1), https://doi.org/10.5670/oceanog.2021.126
 
