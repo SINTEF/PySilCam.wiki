@@ -20,6 +20,8 @@
 ## Scientific Papers
 Fragoso, G. M., Davies, E. J., Fossum, T. O., Ullgren, J. E., Majaneva, S., Aberle, N., Ludvigsen, M., & Johnsen, G. (2022). Contrasting phytoplankton-zooplankton distributions observed through autonomous platforms, in-situ optical sensors and discrete sampling. PloS One, 17(9), e0273874. https://doi.org/10.1371/journal.pone.0273874
 
+Brandvik, P. J., Davies, E., Nepstad, R., & Nordmark, L.-O. (2021). Controlling and Documenting Dispersant Effectiveness During Subsea Dispersant Injection (SSDI) - A Novel System for Dispersant Dosage and In-Situ Monitoring of Oil Droplet and Gas Bubble Sizes. International Oil Spill Conference Proceedings, 2021(1), 1–15. https://doi.org/10.7901/2169-3358-2021.1.689511
+
 N. M. Dannreuther,  D. Halpern,  J. Rullkötter,  D. Yoerger, "Technological Developments Since the Deepwater Horizon Oil Spill", Oceanography, 34(1), https://doi.org/10.5670/oceanog.2021.126
 
 Davies, E. J., McKee, D. & Basedow, S. L. The hidden influence of large particles on ocean colour. Sci. Rep. 11, (2021).
